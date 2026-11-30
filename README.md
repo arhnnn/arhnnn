@@ -1,5 +1,4 @@
 <div align="center">
-
 # Hi, I'm Arhan 👋
 **CS Undergrad @ Chitkara University**
 </div>
